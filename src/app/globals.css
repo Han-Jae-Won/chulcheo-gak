@@ -1,0 +1,25 @@
+@import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --color-paper: #fffdf7;
+  --color-ink: #111827;
+  --color-mark: #fde047;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--color-paper); color: var(--color-ink); word-break: keep-all; overflow-wrap: anywhere; }
+
+/* 영수증 톱니 모양 하단 */
+.receipt-edge {
+  background:
+    linear-gradient(-45deg, transparent 8px, white 0) 0 100% / 16px 16px repeat-x,
+    linear-gradient(45deg, transparent 8px, white 0) 0 100% / 16px 16px repeat-x;
+}
+
+@keyframes flip-in { from { transform: rotateY(90deg); opacity: 0; } to { transform: rotateY(0); opacity: 1; } }
+.flip-in { animation: flip-in 0.45s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .flip-in { animation: none; } }
+
+:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
