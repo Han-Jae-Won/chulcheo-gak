@@ -1,6 +1,6 @@
 # PART 6-2. 공개 작품 소개글 2종
 
-> 올리기 전에 `(배포 주소)`, `(GitHub 주소)`, `(시연 영상 주소)`를 채우세요. 해시태그 #젠랭크 #GenRank 를 붙입니다.
+> 올리기 전에 `https://chulcheo-gak.vercel.app`, `https://github.com/Han-Jae-Won/chulcheo-gak`, `(시연 영상 주소)`를 채우세요. 해시태그 #젠랭크 #GenRank 를 붙입니다.
 
 ---
 
@@ -25,8 +25,8 @@ AI 검색이 답 밑에 다는 출처는 업종·동네·AI마다 꽤 다릅니�
 - 공유 링크에는 점수를 넣지 않고, 연 쪽 서버가 같은 측정 주 데이터로 다시 계산합니다. 카드 이미지는 `next/og`로 그립니다.
 - 계산식은 `/how` 페이지와 README에 공개했고, 손 검산 테스트가 있습니다.
 
-써 보기: (배포 주소)
-코드: (GitHub 주소) — 도움이 되셨다면 스타 부탁드려요. 지표 아이디어나 이슈 환영합니다.
+써 보기: https://chulcheo-gak.vercel.app
+코드: https://github.com/Han-Jae-Won/chulcheo-gak — 도움이 되셨다면 스타 부탁드려요. 지표 아이디어나 이슈 환영합니다.
 시연 영상: (시연 영상 주소)
 
 데이터 출처: GenRank.com (GenRank API v2). 출처각 점수는 AI 답변 인용·언급을 엮은 판단 보조 지표이며 가게의 품질이나 맛을 뜻하지 않습니다.
@@ -48,8 +48,8 @@ AI 검색이 답 밑에 다는 출처는 업종·동네·AI마다 꽤 다릅니�
 
 **4/4**
 링크로 친구 블로거한테 "맞혀 봐" 보내기도 돼요. 로그인 없고 무료예요.
-→ (배포 주소)
+→ https://chulcheo-gak.vercel.app
 데이터 출처: GenRank.com | 매주 일요일 새 측정이 나오면 점수도 바뀌어요.
-만든 코드는 GitHub에 공개했어요: (GitHub 주소)
+만든 코드는 GitHub에 공개했어요: https://github.com/Han-Jae-Won/chulcheo-gak
 
 #젠랭크 #GenRank #체험단 #블로그체험단 #블로거 #AI검색 @genrank.ko
